@@ -72,7 +72,7 @@ URI-driven mesh, KVM and remote access tooling.
 | [uritransport](https://tellmesh.github.io/uritransport/) | URI transport adapters: HTTP/MQTT/SSH/WebSocket/NATS/Serial/USB delegation. | Python |
 | [urivql](https://tellmesh.github.io/urivql/) | urivql:// URI capability pack for urisys-node. | Python |
 | [uriwebrtc](https://tellmesh.github.io/uriwebrtc/) | webrtc:// URI capability pack for urisys-node | Python |
-| [www](https://tellmesh.github.io/www/) | Www | HTML |
+| [www](https://tellmesh.github.io/www/) | Www | Python |
 
 ---
 
