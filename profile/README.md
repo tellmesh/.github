@@ -1,7 +1,7 @@
 # tellmesh
 
 [![Organization](https://img.shields.io/badge/GitHub-tellmesh-black.svg)](https://github.com/tellmesh)
-[![Projects](https://img.shields.io/badge/projects-60-blue.svg)](https://github.com/tellmesh?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-62-blue.svg)](https://github.com/tellmesh?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 URI-driven mesh, KVM and remote access tooling.
@@ -22,7 +22,9 @@ URI-driven mesh, KVM and remote access tooling.
 | [nl2uricontrol](https://tellmesh.github.io/nl2uricontrol/) | Generate UriPack Markpact files from natural language prompts and URI prefixes. | Python |
 | [resource-agent-factory](https://tellmesh.github.io/resource-agent-factory/) | Agent code generation from YAML contracts | Python |
 | [resource-agent-hypervisor](https://tellmesh.github.io/resource-agent-hypervisor/) | Meta-agent and runtime client for TellMesh hypervisor | Python |
+| [set-heyasa-com](https://tellmesh.github.io/set-heyasa-com/) | Set Heyasa Com | Python |
 | [tellmesh](https://tellmesh.github.io/tellmesh/) | TellMesh — URI-first agent monorepo umbrella (uri3, nl2uri, hypervisor, agent factory) | Python |
+| [tellmesh-com](https://tellmesh.github.io/tellmesh-com/) | Tellmesh Com | Python |
 | [touri](https://tellmesh.github.io/touri/) | Generic URI-to-capability manifest runtime for reusable URI backends. | Python |
 | [uri-packs](https://tellmesh.github.io/uri-packs/) | Uri Packs | Python |
 | [uri2flow](https://tellmesh.github.io/uri2flow/) | Compact URI flow to workflow graph compiler for uri3/nl2uri pipelines | HTML |
@@ -78,7 +80,7 @@ URI-driven mesh, KVM and remote access tooling.
 
 ## Statystyki
 
-- **Łącznie projektów**: 59
+- **Łącznie projektów**: 61
 - **Strony projektów**: `https://tellmesh.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-04_
+_Ostatnia aktualizacja: 2026-12-05_
