@@ -1,7 +1,7 @@
 # tellmesh
 
 [![Organization](https://img.shields.io/badge/GitHub-tellmesh-black.svg)](https://github.com/tellmesh)
-[![Projects](https://img.shields.io/badge/projects-62-blue.svg)](https://github.com/tellmesh?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-63-blue.svg)](https://github.com/tellmesh?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 URI-driven mesh, KVM and remote access tooling.
@@ -49,6 +49,7 @@ URI-driven mesh, KVM and remote access tooling.
 | [urikvm](https://tellmesh.github.io/urikvm/) | kvm:// URI capability pack for urisys-node | Python |
 | [urikvm-docker](https://tellmesh.github.io/urikvm-docker/) | Docker glue for urikvm bundle — installs tellmesh sibling packs | Python |
 | [urikvmedge](https://tellmesh.github.io/urikvmedge/) | KVM docker bundle CLI (urisys-kvm) — composes urikvm/him/ocr/llm packs | Python |
+| [urilease](https://tellmesh.github.io/urilease/) | lease:// URI capability pack — authoritative change-lease lifecycle, CAS fencing, and settlement for TellMesh and Wellmanifest | Python |
 | [urillm](https://tellmesh.github.io/urillm/) | llm:// URI capability pack (vision/heuristic) for urisys-node | Python |
 | [urimail](https://tellmesh.github.io/urimail/) | urimail:// URI capability pack for urisys-node. | Python |
 | [urimessage](https://tellmesh.github.io/urimessage/) | message:// URI capability pack for urisys-node | Python |
@@ -80,7 +81,7 @@ URI-driven mesh, KVM and remote access tooling.
 
 ## Statystyki
 
-- **Łącznie projektów**: 61
+- **Łącznie projektów**: 62
 - **Strony projektów**: `https://tellmesh.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-15_
