@@ -84,4 +84,4 @@ URI-driven mesh, KVM and remote access tooling.
 - **Łącznie projektów**: 62
 - **Strony projektów**: `https://tellmesh.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-19_
+_Ostatnia aktualizacja: 2026-12-20_
