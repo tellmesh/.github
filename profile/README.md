@@ -18,10 +18,10 @@ URI-driven mesh, KVM and remote access tooling.
 | [hypervisor-dashboard](https://tellmesh.github.io/hypervisor-dashboard/) | System observer/renderer agent — URI dashboard for hypervisor autonomy | Python |
 | [markpact-contracts](https://tellmesh.github.io/markpact-contracts/) | Markpact Contracts | Shell |
 | [markpact-pololu](https://tellmesh.github.io/markpact-pololu/) | Markpact Pololu | Go |
-| [nl2uri](https://tellmesh.github.io/nl2uri/) | Nl2Uri | Python |
+| [nl2uri](https://tellmesh.github.io/nl2uri/) | Natural language to URI Tree planning and nl2a pipeline CLI | Python |
 | [nl2uricontrol](https://tellmesh.github.io/nl2uricontrol/) | Generate UriPack Markpact files from natural language prompts and URI prefixes. | Python |
 | [pay-tellmesh-com](https://tellmesh.github.io/pay-tellmesh-com/) | Pay Tellmesh Com | PHP |
-| [resource-agent-factory](https://tellmesh.github.io/resource-agent-factory/) | Resource Agent Factory | Python |
+| [resource-agent-factory](https://tellmesh.github.io/resource-agent-factory/) | Agent code generation from YAML contracts | Python |
 | [resource-agent-hypervisor](https://tellmesh.github.io/resource-agent-hypervisor/) | Meta-agent and runtime client for TellMesh hypervisor | Python |
 | [set-heyasa-com](https://tellmesh.github.io/set-heyasa-com/) | Set Heyasa Com | Python |
 | [tellmesh](https://tellmesh.github.io/tellmesh/) | TellMesh — URI-first agent monorepo umbrella (uri3, nl2uri, hypervisor, agent factory) | Python |
@@ -40,7 +40,7 @@ URI-driven mesh, KVM and remote access tooling.
 | [uricontrol](https://tellmesh.github.io/uricontrol/) | Thin URI-native control-plane core for software, services and devices. | HTML |
 | [uricontrol-js](https://tellmesh.github.io/uricontrol-js/) | URI-native control core for browser and Node.js: URI -> manifest -> policy -> handler -> events. | JavaScript |
 | [uridemo](https://tellmesh.github.io/uridemo/) | Uridemo | JavaScript |
-| [urienv](https://tellmesh.github.io/urienv/) | Urienv | Python |
+| [urienv](https://tellmesh.github.io/urienv/) | env:// URI capability pack. | Python |
 | [urienv-docker](https://tellmesh.github.io/urienv-docker/) | Docker glue for env:// URI capability pack | Python |
 | [urigen](https://tellmesh.github.io/urigen/) | URI Ecosystem Generator - proposals, ecosystem artifacts, verification, and explain maps. | Python |
 | [uriguard](https://tellmesh.github.io/uriguard/) | URI guard: operation limits, shell allowlist/denylist, risk gate, dry-run policy. | Python |
@@ -49,7 +49,7 @@ URI-driven mesh, KVM and remote access tooling.
 | [urikv](https://tellmesh.github.io/urikv/) | kv:// and log:// URI packs — shared state and system introspection for urisys-node. | Python |
 | [urikvm](https://tellmesh.github.io/urikvm/) | kvm:// URI capability pack for urisys-node | Python |
 | [urikvm-docker](https://tellmesh.github.io/urikvm-docker/) | Docker glue for urikvm bundle — installs tellmesh sibling packs | Python |
-| [urikvmedge](https://tellmesh.github.io/urikvmedge/) | Urikvmedge | Python |
+| [urikvmedge](https://tellmesh.github.io/urikvmedge/) | KVM docker bundle CLI (urisys-kvm) — composes urikvm/him/ocr/llm packs | Python |
 | [urilease](https://tellmesh.github.io/urilease/) | lease:// URI capability pack — authoritative change-lease lifecycle, CAS fencing, and settlement for TellMesh and Wellmanifest | Python |
 | [urillm](https://tellmesh.github.io/urillm/) | llm:// URI capability pack (vision/heuristic) for urisys-node | Python |
 | [urimail](https://tellmesh.github.io/urimail/) | urimail:// URI capability pack for urisys-node. | Python |
@@ -66,11 +66,11 @@ URI-driven mesh, KVM and remote access tooling.
 | [urishell](https://tellmesh.github.io/urishell/) | shell:// URI capability pack | Python |
 | [uristepper](https://tellmesh.github.io/uristepper/) | stepper:// URI capability pack | Python |
 | [uristepper-docker](https://tellmesh.github.io/uristepper-docker/) | Docker demo for stepper:// (device profile, flows, markpact bundle) | Python |
-| [uristepperedge](https://tellmesh.github.io/uristepperedge/) | Uristepperedge | Python |
+| [uristepperedge](https://tellmesh.github.io/uristepperedge/) | HTTP edge runtime for stepper:// on device hosts | Python |
 | [uristt](https://tellmesh.github.io/uristt/) | stt:// and tts:// URI capability packs for urisys-node | Python |
 | [urisys](https://tellmesh.github.io/urisys/) | URI control system managers/controllers over separate uri capability packs. | Python |
 | [urisys-automation-lab](https://tellmesh.github.io/urisys-automation-lab/) | urisys automation lab — server, flows, voice/WebRTC packs (separate wheels) | Python |
-| [urisys-dev](https://tellmesh.github.io/urisys-dev/) | Urisys Dev | Python |
+| [urisys-dev](https://tellmesh.github.io/urisys-dev/) | urisys development tooling — Markpact contract/pack generation from manifest.yaml | Python |
 | [urisys-node](https://tellmesh.github.io/urisys-node/) | urisys-node slave: screen/kvm/him URI server components | Python |
 | [urisysedge](https://tellmesh.github.io/urisysedge/) | ARCHIVED: edge runtime moved to tellmesh/uricore (uricontrol.edge). Use urirouter + uricore instead. | Python |
 | [uritransport](https://tellmesh.github.io/uritransport/) | URI transport adapters: HTTP/MQTT/SSH/WebSocket/NATS/Serial/USB delegation. | Python |
@@ -85,4 +85,4 @@ URI-driven mesh, KVM and remote access tooling.
 - **Łącznie projektów**: 63
 - **Strony projektów**: `https://tellmesh.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-25_
+_Ostatnia aktualizacja: 2026-12-26_
