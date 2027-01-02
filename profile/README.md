@@ -28,7 +28,7 @@ URI-driven mesh, KVM and remote access tooling.
 | [tellmesh-com](https://tellmesh.github.io/tellmesh-com/) | Tellmesh Com | Python |
 | [touri](https://tellmesh.github.io/touri/) | Generic URI-to-capability manifest runtime for reusable URI backends. | Python |
 | [uri-packs](https://tellmesh.github.io/uri-packs/) | Uri Packs | Python |
-| [uri2flow](https://tellmesh.github.io/uri2flow/) | Compact URI flow to workflow graph compiler for uri3/nl2uri pipelines | HTML |
+| [uri2flow](https://tellmesh.github.io/uri2flow/) | Compact URI flow to workflow graph compiler for uri3/nl2uri pipelines | Python |
 | [uri2ops](https://tellmesh.github.io/uri2ops/) | URI Operation Registry and Operator Runtime | Python |
 | [uri2pact](https://tellmesh.github.io/uri2pact/) | Markpact/pactown README import — fenced blocks to capability/flow YAML. | Python |
 | [uri2run](https://tellmesh.github.io/uri2run/) | URI runtime transport layer — python, shell, HTTP, flow, graph, uri2ops. | Python |
@@ -85,4 +85,4 @@ URI-driven mesh, KVM and remote access tooling.
 - **Łącznie projektów**: 63
 - **Strony projektów**: `https://tellmesh.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2027-01-01_
+_Ostatnia aktualizacja: 2027-01-02_
